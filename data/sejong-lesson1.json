@@ -470,16 +470,17 @@
     "point": "笔记补充词",
     "explanation": "日本写作 일본。",
     "source": "Markdown 笔记补充（拼写校正）",
-    "audio": "sejong-audio/lesson1/sejong1-l1-018-yuna.mp3",
-    "audio_status": "Yuna 合成语音 · 教材真人录音未匹配",
-    "audio_verification": "macOS_Yuna_generated_decode_passed",
+    "audio": "sejong-audio/lesson1/sejong1-l1-018-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 175,
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
       "text": "일본"
-    }
+    },
+    "duration": 0.934
   },
   {
     "id": "sejong1-l1-019",
@@ -490,16 +491,17 @@
     "point": "笔记补充词",
     "explanation": "笔记原写 여국，已纠正为 영국。",
     "source": "Markdown 笔记补充（拼写校正）",
-    "audio": "sejong-audio/lesson1/sejong1-l1-019-yuna.mp3",
-    "audio_status": "Yuna 合成语音 · 教材真人录音未匹配",
-    "audio_verification": "macOS_Yuna_generated_decode_passed",
+    "audio": "sejong-audio/lesson1/sejong1-l1-019-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 175,
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
       "text": "영국"
-    }
+    },
+    "duration": 0.956
   },
   {
     "id": "sejong1-l1-020",
@@ -510,16 +512,17 @@
     "point": "笔记补充词",
     "explanation": "笔记原写 리지아，已纠正为 러시아。",
     "source": "Markdown 笔记补充（拼写校正）",
-    "audio": "sejong-audio/lesson1/sejong1-l1-020-yuna.mp3",
-    "audio_status": "Yuna 合成语音 · 教材真人录音未匹配",
-    "audio_verification": "macOS_Yuna_generated_decode_passed",
+    "audio": "sejong-audio/lesson1/sejong1-l1-020-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 175,
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
       "text": "러시아"
-    }
+    },
+    "duration": 1.107
   },
   {
     "id": "sejong1-l1-021",
@@ -530,17 +533,18 @@
     "point": "이에요／예요",
     "explanation": "한국 사람＋이에요；사람 有收音 ㅁ，因此用 이에요。",
     "source": "教材词汇例句 p.4",
-    "audio": "sejong-audio/lesson1/sejong1-l1-021-yuna.mp3",
-    "audio_status": "Yuna 合成语音 · 教材真人录音未匹配",
-    "audio_verification": "macOS_Yuna_generated_decode_passed",
+    "audio": "sejong-audio/lesson1/sejong1-l1-021-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "target": "한국",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 175,
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
       "text": "이지윤 씨는 한국 사람이에요."
-    }
+    },
+    "duration": 4.095
   },
   {
     "id": "sejong1-l1-022",
@@ -551,17 +555,18 @@
     "point": "이에요／예요",
     "explanation": "疑问通过语调和问号表达；사람＋이에요。씨 是姓名后的礼貌称呼。",
     "source": "教材词汇例句 p.4",
-    "audio": "sejong-audio/lesson1/sejong1-l1-022-yuna.mp3",
-    "audio_status": "Yuna 合成语音 · 教材真人录音未匹配",
-    "audio_verification": "macOS_Yuna_generated_decode_passed",
+    "audio": "sejong-audio/lesson1/sejong1-l1-022-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "target": "중국",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 175,
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
       "text": "왕밍 씨는 중국 사람이에요?"
-    }
+    },
+    "duration": 2.821
   },
   {
     "id": "sejong1-l1-023",
@@ -572,17 +577,18 @@
     "point": "이에요／예요",
     "explanation": "여기＋는：以“这里”为话题；프랑스 无收音，所以接 예요。",
     "source": "教材词汇例句 p.4",
-    "audio": "sejong-audio/lesson1/sejong1-l1-023-yuna.mp3",
-    "audio_status": "Yuna 合成语音 · 教材真人录音未匹配",
-    "audio_verification": "macOS_Yuna_generated_decode_passed",
+    "audio": "sejong-audio/lesson1/sejong1-l1-023-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "target": "프랑스",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 175,
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
       "text": "여기는 프랑스예요."
-    }
+    },
+    "duration": 2.391
   },
   {
     "id": "sejong1-l1-024",
@@ -593,17 +599,18 @@
     "point": "이에요／예요",
     "explanation": "브라질 最后音节 질 有收音 ㄹ，所以接 이에요。",
     "source": "教材词汇例句 p.4",
-    "audio": "sejong-audio/lesson1/sejong1-l1-024-yuna.mp3",
-    "audio_status": "Yuna 合成语音 · 教材真人录音未匹配",
-    "audio_verification": "macOS_Yuna_generated_decode_passed",
+    "audio": "sejong-audio/lesson1/sejong1-l1-024-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "target": "브라질",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 175,
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
       "text": "여기는 브라질이에요?"
-    }
+    },
+    "duration": 2.27
   },
   {
     "id": "sejong1-l1-025",
@@ -614,17 +621,18 @@
     "point": "이에요／예요",
     "explanation": "“国家＋사람”表示某国人；判断句尾看 사람 的收音，不看国家名。",
     "source": "教材词汇例句 p.4",
-    "audio": "sejong-audio/lesson1/sejong1-l1-025-yuna.mp3",
-    "audio_status": "Yuna 合成语音 · 教材真人录音未匹配",
-    "audio_verification": "macOS_Yuna_generated_decode_passed",
+    "audio": "sejong-audio/lesson1/sejong1-l1-025-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "target": "미국",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 175,
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
       "text": "로라 씨는 미국 사람이에요."
-    }
+    },
+    "duration": 3.003
   },
   {
     "id": "sejong1-l1-026",
@@ -635,17 +643,18 @@
     "point": "이에요／예요",
     "explanation": "저＋는 表示“至于我”；사람 有收音，接 이에요。",
     "source": "教材词汇例句 p.4",
-    "audio": "sejong-audio/lesson1/sejong1-l1-026-yuna.mp3",
-    "audio_status": "Yuna 合成语音 · 教材真人录音未匹配",
-    "audio_verification": "macOS_Yuna_generated_decode_passed",
+    "audio": "sejong-audio/lesson1/sejong1-l1-026-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "target": "케냐",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 175,
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
       "text": "저는 케냐 사람이에요."
-    }
+    },
+    "duration": 2.719
   },
   {
     "id": "sejong1-l1-027",
@@ -656,17 +665,18 @@
     "point": "이에요／예요",
     "explanation": "姓名＋씨＋는；句尾升调提问。호주 虽无收音，这里仍是 사람＋이에요。",
     "source": "教材词汇例句 p.4",
-    "audio": "sejong-audio/lesson1/sejong1-l1-027-yuna.mp3",
-    "audio_status": "Yuna 合成语音 · 教材真人录音未匹配",
-    "audio_verification": "macOS_Yuna_generated_decode_passed",
+    "audio": "sejong-audio/lesson1/sejong1-l1-027-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "target": "호주",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 175,
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
       "text": "마크 씨는 호주 사람이에요?"
-    }
+    },
+    "duration": 2.991
   },
   {
     "id": "sejong1-l1-028",
@@ -677,17 +687,18 @@
     "point": "이에요／예요",
     "explanation": "베트남 사람 是“越南人”；疑问句不额外添加中文“吗”对应的词。",
     "source": "教材词汇例句 p.4",
-    "audio": "sejong-audio/lesson1/sejong1-l1-028-yuna.mp3",
-    "audio_status": "Yuna 合成语音 · 教材真人录音未匹配",
-    "audio_verification": "macOS_Yuna_generated_decode_passed",
+    "audio": "sejong-audio/lesson1/sejong1-l1-028-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "target": "베트남",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 175,
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
       "text": "투이 씨는 베트남 사람이에요?"
-    }
+    },
+    "duration": 2.891
   },
   {
     "id": "sejong1-l1-029",
@@ -698,17 +709,18 @@
     "point": "이에요／예요",
     "explanation": "教材原例句拓展：地点＋에서 왔어요，表示“从……来”。先理解整句，不要求本课掌握动词变形。",
     "source": "教材词汇例句 p.4",
-    "audio": "sejong-audio/lesson1/sejong1-l1-029-yuna.mp3",
-    "audio_status": "Yuna 合成语音 · 教材真人录音未匹配",
-    "audio_verification": "macOS_Yuna_generated_decode_passed",
+    "audio": "sejong-audio/lesson1/sejong1-l1-029-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "target": "이탈리아",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 175,
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
       "text": "레오 씨는 이탈리아에서 왔어요."
-    }
+    },
+    "duration": 3.174
   },
   {
     "id": "sejong1-l1-030",
@@ -750,17 +762,18 @@
     "point": "은／는 · 이에요／예요",
     "explanation": "경찰 的 찰 有收音 ㄹ，因此接 이에요；疑问依靠语调。",
     "source": "教材词汇例句 p.5",
-    "audio": "sejong-audio/lesson1/sejong1-l1-031-yuna.mp3",
-    "audio_status": "Yuna 合成语音 · 教材真人录音未匹配",
-    "audio_verification": "macOS_Yuna_generated_decode_passed",
+    "audio": "sejong-audio/lesson1/sejong1-l1-031-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "target": "경찰",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 175,
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
       "text": "수연 씨는 경찰이에요?"
-    }
+    },
+    "duration": 2.518
   },
   {
     "id": "sejong1-l1-032",
@@ -771,17 +784,18 @@
     "point": "은／는 · 이에요／예요",
     "explanation": "사람 有收音→은；영화배우 无收音→예요。两处助词／句尾各看紧邻的名词。",
     "source": "教材词汇例句 p.5",
-    "audio": "sejong-audio/lesson1/sejong1-l1-032-yuna.mp3",
-    "audio_status": "Yuna 合成语音 · 教材真人录音未匹配",
-    "audio_verification": "macOS_Yuna_generated_decode_passed",
+    "audio": "sejong-audio/lesson1/sejong1-l1-032-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "target": "영화배우",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 175,
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
       "text": "저 사람은 영화배우예요."
-    }
+    },
+    "duration": 3.018
   },
   {
     "id": "sejong1-l1-033",
@@ -792,17 +806,18 @@
     "point": "은／는 · 이에요／예요",
     "explanation": "운동선수 最后音节 수 无收音，接 예요。",
     "source": "教材词汇例句 p.5",
-    "audio": "sejong-audio/lesson1/sejong1-l1-033-yuna.mp3",
-    "audio_status": "Yuna 合成语音 · 教材真人录音未匹配",
-    "audio_verification": "macOS_Yuna_generated_decode_passed",
+    "audio": "sejong-audio/lesson1/sejong1-l1-033-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "target": "운동선수",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 175,
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
       "text": "미나 씨는 운동선수예요?"
-    }
+    },
+    "duration": 2.699
   },
   {
     "id": "sejong1-l1-034",
@@ -813,17 +828,18 @@
     "point": "은／는 · 이에요／예요",
     "explanation": "아버지 无收音→는；요리사 无收音→예요。우리 在亲属表达中常对应中文“我／我们”。",
     "source": "教材词汇例句 p.5",
-    "audio": "sejong-audio/lesson1/sejong1-l1-034-yuna.mp3",
-    "audio_status": "Yuna 合成语音 · 教材真人录音未匹配",
-    "audio_verification": "macOS_Yuna_generated_decode_passed",
+    "audio": "sejong-audio/lesson1/sejong1-l1-034-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "target": "요리사",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 175,
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
       "text": "우리 아버지는 요리사예요."
-    }
+    },
+    "duration": 2.618
   },
   {
     "id": "sejong1-l1-035",
@@ -834,17 +850,18 @@
     "point": "은／는 · 이에요／예요",
     "explanation": "어머니 无收音→는；회사원 的 원 有收音 ㄴ→이에요。",
     "source": "教材词汇例句 p.5",
-    "audio": "sejong-audio/lesson1/sejong1-l1-035-yuna.mp3",
-    "audio_status": "Yuna 合成语音 · 教材真人录音未匹配",
-    "audio_verification": "macOS_Yuna_generated_decode_passed",
+    "audio": "sejong-audio/lesson1/sejong1-l1-035-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "target": "회사원",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 175,
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
       "text": "우리 어머니는 회사원이에요."
-    }
+    },
+    "duration": 2.904
   },
   {
     "id": "sejong1-l1-036",
@@ -883,17 +900,18 @@
     "point": "은／는 · 이에요／예요",
     "explanation": "의사 无收音→예요。씨가 中的 가 是主格助词，本例只作识别；它与话题助词 은/는 不完全等同。",
     "source": "教材词汇例句 p.5",
-    "audio": "sejong-audio/lesson1/sejong1-l1-037-yuna.mp3",
-    "audio_status": "Yuna 合成语音 · 教材真人录音未匹配",
-    "audio_verification": "macOS_Yuna_generated_decode_passed",
+    "audio": "sejong-audio/lesson1/sejong1-l1-037-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "target": "의사",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 175,
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
       "text": "하준 씨가 의사예요?"
-    }
+    },
+    "duration": 2.364
   },
   {
     "id": "sejong1-l1-038",
@@ -958,16 +976,17 @@
     "point": "뭐예요? · 名字＋이에요",
     "explanation": "뭐 无收音，接 예요；다니엘 有收音 ㄹ，接 이에요。이름이 中 이 是主格助词，不要当成 은/는 的收音变化。",
     "source": "教材语法 p.42",
-    "audio": "sejong-audio/lesson1/sejong1-l1-040-yuna.mp3",
-    "audio_status": "Yuna 合成语音 · 教材真人录音未匹配",
-    "audio_verification": "macOS_Yuna_generated_decode_passed",
+    "audio": "sejong-audio/lesson1/sejong1-l1-040-gemini.mp3",
+    "audio_status": "Gemini 合成 · 男女对话",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 175,
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat / Charon",
       "text": "이름이 뭐예요?\n저는 다니엘이에요."
-    }
+    },
+    "duration": 4.473
   },
   {
     "id": "sejong1-l1-041",
@@ -978,16 +997,17 @@
     "point": "判断疑问与回答",
     "explanation": "회사원、학생 都有收音，因此接 이에요。아니요 是独立的“不是／不”；不要由此推导出“名词＋아니요”的否定句规则。",
     "source": "教材语法 p.42",
-    "audio": "sejong-audio/lesson1/sejong1-l1-041-yuna.mp3",
-    "audio_status": "Yuna 合成语音 · 教材真人录音未匹配",
-    "audio_verification": "macOS_Yuna_generated_decode_passed",
+    "audio": "sejong-audio/lesson1/sejong1-l1-041-gemini.mp3",
+    "audio_status": "Gemini 合成 · 男女对话",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 175,
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat / Charon",
       "text": "회사원이에요?\n아니요. 저는 학생이에요."
-    }
+    },
+    "duration": 4.092
   },
   {
     "id": "sejong1-l1-042",
@@ -1025,16 +1045,17 @@
     "point": "씨＋는 · 저＋는",
     "explanation": "씨、저 均无收音，接 는；요리사 无收音，接 예요。称呼对方时可以用姓名＋씨。",
     "source": "教材语法 p.43",
-    "audio": "sejong-audio/lesson1/sejong1-l1-043-yuna.mp3",
-    "audio_status": "Yuna 合成语音 · 教材真人录音未匹配",
-    "audio_verification": "macOS_Yuna_generated_decode_passed",
+    "audio": "sejong-audio/lesson1/sejong1-l1-043-gemini.mp3",
+    "audio_status": "Gemini 合成 · 男女对话",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 175,
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Charon / Sulafat",
       "text": "제니 씨는 요리사예요?\n네. 저는 요리사예요."
-    }
+    },
+    "duration": 5.597
   },
   {
     "id": "sejong1-l1-044",
@@ -1045,16 +1066,17 @@
     "point": "有收音＋은 · 어느 나라",
     "explanation": "수완 最后音节 완 有收音 ㄴ，接 은。어느 나라 表示“哪个国家”。回答中省略已知话题。",
     "source": "教材语法 p.43",
-    "audio": "sejong-audio/lesson1/sejong1-l1-044-yuna.mp3",
-    "audio_status": "Yuna 合成语音 · 教材真人录音未匹配",
-    "audio_verification": "macOS_Yuna_generated_decode_passed",
+    "audio": "sejong-audio/lesson1/sejong1-l1-044-gemini.mp3",
+    "audio_status": "Gemini 合成 · 男女对话",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 175,
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat / Charon",
       "text": "수완은 어느 나라 사람이에요?\n베트남 사람이에요."
-    }
+    },
+    "duration": 5.046
   },
   {
     "id": "sejong1-l1-045",
@@ -1119,16 +1141,17 @@
     "point": "有收音＋은；无收音＋예요",
     "explanation": "왕밍 有收音 ㅇ，接 은；의사 无收音，接 예요。两处分别判断，不用主语的收音决定谓语句尾。",
     "source": "自编补充例句：回应笔记中的对比需求",
-    "audio": "sejong-audio/lesson1/sejong1-l1-047-yuna.mp3",
-    "audio_status": "Yuna 合成语音 · 教材真人录音未匹配",
-    "audio_verification": "macOS_Yuna_generated_decode_passed",
+    "audio": "sejong-audio/lesson1/sejong1-l1-047-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 175,
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
       "text": "왕밍은 의사예요."
-    }
+    },
+    "duration": 2.23
   },
   {
     "id": "sejong1-l1-048",
@@ -1139,15 +1162,16 @@
     "point": "无收音＋는；有收音＋이에요",
     "explanation": "제니 无收音，接 는；학생 有收音 ㅇ，接 이에요。本课判断句可先记“话题＋은/는＋身份名词＋이에요/예요”，不含宾语。",
     "source": "自编补充例句：回应笔记中的对比需求",
-    "audio": "sejong-audio/lesson1/sejong1-l1-048-yuna.mp3",
-    "audio_status": "Yuna 合成语音 · 教材真人录音未匹配",
-    "audio_verification": "macOS_Yuna_generated_decode_passed",
+    "audio": "sejong-audio/lesson1/sejong1-l1-048-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 175,
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
       "text": "제니는 학생이에요."
-    }
+    },
+    "duration": 2.099
   }
 ]

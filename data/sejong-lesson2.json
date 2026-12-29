@@ -134,18 +134,17 @@
     "point": "일하다 → 일해요",
     "explanation": "일하다→일해요；例句人名按教材韩文保留。 例句：아이샤 씨가 일해요.",
     "source": "教材词汇 p.6；原形为整理补充",
-    "audio": "sejong-audio/lesson2/sejong1-l2-007-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-007-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
-      "text": "일해요",
-      "emotion_control": false
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
+      "text": "일해요"
     },
-    "duration": 0.62
+    "duration": 1.527
   },
   {
     "id": "sejong1-l2-008",
@@ -429,18 +428,17 @@
     "point": "쉬다 → 쉬어요",
     "explanation": "쉬＋어요→쉬어요，ㅟ 后接 어요。",
     "source": "教材词汇例句 p.6",
-    "audio": "sejong-audio/lesson2/sejong1-l2-021-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-021-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
-      "text": "유진 씨가 쉬어요.",
-      "emotion_control": false
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
+      "text": "유진 씨가 쉬어요."
     },
-    "duration": 1.37
+    "duration": 2.08
   },
   {
     "id": "sejong1-l2-022",
@@ -451,18 +449,17 @@
     "point": "먹다 → 먹어요",
     "explanation": "먹＋어요→먹어요；밥을 是“饭＋宾语助词”。",
     "source": "教材词汇例句 p.6",
-    "audio": "sejong-audio/lesson2/sejong1-l2-022-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-022-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
-      "text": "메이 씨가 밥을 먹어요.",
-      "emotion_control": false
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
+      "text": "메이 씨가 밥을 먹어요."
     },
-    "duration": 1.67
+    "duration": 2.2
   },
   {
     "id": "sejong1-l2-023",
@@ -473,18 +470,17 @@
     "point": "운동하다 → 운동해요",
     "explanation": "운동하＋여요 通常缩成 운동해요，整块记 하다→해요。",
     "source": "教材词汇例句 p.6",
-    "audio": "sejong-audio/lesson2/sejong1-l2-023-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-023-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
-      "text": "안나 씨가 운동해요.",
-      "emotion_control": false
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
+      "text": "안나 씨가 운동해요."
     },
-    "duration": 1.6
+    "duration": 2.181
   },
   {
     "id": "sejong1-l2-024",
@@ -495,18 +491,17 @@
     "point": "마시다 → 마셔요",
     "explanation": "마시＋어요→마셔요；시＋어 合成 셔。",
     "source": "教材词汇例句 p.6",
-    "audio": "sejong-audio/lesson2/sejong1-l2-024-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-024-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
-      "text": "다니엘 씨가 물을 마셔요.",
-      "emotion_control": false
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
+      "text": "다니엘 씨가 물을 마셔요."
     },
-    "duration": 1.78
+    "duration": 2.95
   },
   {
     "id": "sejong1-l2-025",
@@ -517,18 +512,17 @@
     "point": "전화하다 → 전화해요",
     "explanation": "전화하다→전화해요，和 공부하다 同一类。",
     "source": "教材词汇例句 p.6",
-    "audio": "sejong-audio/lesson2/sejong1-l2-025-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-025-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
-      "text": "칼리드 씨가 전화해요.",
-      "emotion_control": false
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
+      "text": "칼리드 씨가 전화해요."
     },
-    "duration": 1.7
+    "duration": 2.251
   },
   {
     "id": "sejong1-l2-026",
@@ -539,18 +533,17 @@
     "point": "자다 → 자요",
     "explanation": "자＋아요→자요，相同的 ㅏ 合并。",
     "source": "教材词汇例句 p.6",
-    "audio": "sejong-audio/lesson2/sejong1-l2-026-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-026-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
-      "text": "지윤 씨가 자요.",
-      "emotion_control": false
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
+      "text": "지윤 씨가 자요."
     },
-    "duration": 1.16
+    "duration": 2.028
   },
   {
     "id": "sejong1-l2-027",
@@ -561,18 +554,17 @@
     "point": "일하다 → 일해요",
     "explanation": "일하다→일해요；例句人名按教材韩文保留。",
     "source": "教材词汇例句 p.6",
-    "audio": "sejong-audio/lesson2/sejong1-l2-027-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-027-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
-      "text": "아이샤 씨가 일해요.",
-      "emotion_control": false
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
+      "text": "아이샤 씨가 일해요."
     },
-    "duration": 1.47
+    "duration": 2.351
   },
   {
     "id": "sejong1-l2-028",
@@ -583,18 +575,17 @@
     "point": "가다 → 가요",
     "explanation": "가＋아요→가요；目的地＋에 가요。",
     "source": "教材词汇例句 p.6",
-    "audio": "sejong-audio/lesson2/sejong1-l2-028-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-028-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
-      "text": "마크 씨가 회사에 가요.",
-      "emotion_control": false
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
+      "text": "마크 씨가 회사에 가요."
     },
-    "duration": 1.63
+    "duration": 3.469
   },
   {
     "id": "sejong1-l2-029",
@@ -605,18 +596,17 @@
     "point": "읽다 → 읽어요",
     "explanation": "읽＋어요→읽어요；词干收音保留，朗读时注意连音。",
     "source": "教材词汇例句 p.6",
-    "audio": "sejong-audio/lesson2/sejong1-l2-029-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-029-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
-      "text": "수아 씨가 책을 읽어요.",
-      "emotion_control": false
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
+      "text": "수아 씨가 책을 읽어요."
     },
-    "duration": 1.82
+    "duration": 3.29
   },
   {
     "id": "sejong1-l2-030",
@@ -627,18 +617,17 @@
     "point": "이야기하다 → 이야기해요",
     "explanation": "이야기하다→이야기해요，하다 部分变形。",
     "source": "教材词汇例句 p.6",
-    "audio": "sejong-audio/lesson2/sejong1-l2-030-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-030-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
-      "text": "유키 씨가 이야기해요.",
-      "emotion_control": false
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
+      "text": "유키 씨가 이야기해요."
     },
-    "duration": 1.69
+    "duration": 2.202
   },
   {
     "id": "sejong1-l2-031",
@@ -649,18 +638,17 @@
     "point": "공부하다 → 공부해요",
     "explanation": "공부하다→공부해요。",
     "source": "教材词汇例句 p.6",
-    "audio": "sejong-audio/lesson2/sejong1-l2-031-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-031-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
-      "text": "로라 씨가 공부해요.",
-      "emotion_control": false
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
+      "text": "로라 씨가 공부해요."
     },
-    "duration": 1.56
+    "duration": 2.738
   },
   {
     "id": "sejong1-l2-032",
@@ -671,18 +659,17 @@
     "point": "오다 → 와요",
     "explanation": "오＋아요→와요；ㅗ＋ㅏ 合成 ㅘ。",
     "source": "教材词汇例句 p.6",
-    "audio": "sejong-audio/lesson2/sejong1-l2-032-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-032-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
-      "text": "모하메드 씨가 한국에 와요.",
-      "emotion_control": false
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
+      "text": "모하메드 씨가 한국에 와요."
     },
-    "duration": 1.88
+    "duration": 3.037
   },
   {
     "id": "sejong1-l2-033",
@@ -714,18 +701,17 @@
     "point": "옷 가게",
     "explanation": "옷 가게 是“衣服商店”；整个场所名后接 에。",
     "source": "教材词汇例句 p.7",
-    "audio": "sejong-audio/lesson2/sejong1-l2-034-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-034-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
-      "text": "지윤 씨가 옷 가게에 가요.",
-      "emotion_control": false
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
+      "text": "지윤 씨가 옷 가게에 가요."
     },
-    "duration": 1.71
+    "duration": 3.321
   },
   {
     "id": "sejong1-l2-035",
@@ -736,18 +722,17 @@
     "point": "카페",
     "explanation": "카페＋에→카페에，两个 에 都保留。",
     "source": "教材词汇例句 p.7",
-    "audio": "sejong-audio/lesson2/sejong1-l2-035-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-035-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
-      "text": "마크 씨가 카페에 가요.",
-      "emotion_control": false
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
+      "text": "마크 씨가 카페에 가요."
     },
-    "duration": 1.69
+    "duration": 3.137
   },
   {
     "id": "sejong1-l2-036",
@@ -758,18 +743,17 @@
     "point": "회사",
     "explanation": "회사에 다녀요 表示经常往返、在公司上班；회사에 가요 表示去公司。",
     "source": "教材词汇例句 p.7",
-    "audio": "sejong-audio/lesson2/sejong1-l2-036-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-036-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
-      "text": "유진 씨는 회사에 다녀요.",
-      "emotion_control": false
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
+      "text": "유진 씨는 회사에 다녀요."
     },
-    "duration": 1.82
+    "duration": 3.49
   },
   {
     "id": "sejong1-l2-037",
@@ -780,18 +764,17 @@
     "point": "세종학당",
     "explanation": "다니다→다녀요，可描述经常去某学校学习。",
     "source": "教材词汇例句 p.7",
-    "audio": "sejong-audio/lesson2/sejong1-l2-037-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-037-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
-      "text": "저는 세종학당에 다녀요.",
-      "emotion_control": false
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
+      "text": "저는 세종학당에 다녀요."
     },
-    "duration": 1.85
+    "duration": 3.236
   },
   {
     "id": "sejong1-l2-038",
@@ -802,18 +785,17 @@
     "point": "사무실",
     "explanation": "지금 是“现在”；用升调询问是否去办公室。",
     "source": "教材词汇例句 p.7",
-    "audio": "sejong-audio/lesson2/sejong1-l2-038-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-038-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
-      "text": "메이 씨, 지금 사무실에 가요?",
-      "emotion_control": false
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
+      "text": "메이 씨, 지금 사무실에 가요?"
     },
-    "duration": 2.34
+    "duration": 3.024
   },
   {
     "id": "sejong1-l2-039",
@@ -824,18 +806,17 @@
     "point": "화장실",
     "explanation": "어디예요? 询问地点；어디에 가요? 询问目的地。",
     "source": "教材词汇例句 p.7",
-    "audio": "sejong-audio/lesson2/sejong1-l2-039-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-039-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
-      "text": "화장실은 어디예요?",
-      "emotion_control": false
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
+      "text": "화장실은 어디예요?"
     },
-    "duration": 1.44
+    "duration": 2.138
   },
   {
     "id": "sejong1-l2-040",
@@ -846,18 +827,17 @@
     "point": "집",
     "explanation": "안나 씨 집 表示安娜的家；去家里用 집에 가요。",
     "source": "教材词汇例句 p.7",
-    "audio": "sejong-audio/lesson2/sejong1-l2-040-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-040-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
-      "text": "여기는 안나 씨 집이에요?",
-      "emotion_control": false
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
+      "text": "여기는 안나 씨 집이에요?"
     },
-    "duration": 1.86
+    "duration": 3.035
   },
   {
     "id": "sejong1-l2-041",
@@ -889,18 +869,17 @@
     "point": "하다 → 해요",
     "explanation": "공부하다→공부해요。日常敬语中，陈述与提问可用相同词尾，靠语调区别。",
     "source": "教材语法 p.44",
-    "audio": "sejong-audio/lesson2/sejong1-l2-042-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-042-gemini.mp3",
+    "audio_status": "Gemini 合成 · 男女对话",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
-      "text": "지금 공부해요?\n네. 한국어 공부해요.",
-      "emotion_control": false
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat / Charon",
+      "text": "지금 공부해요?\n네. 한국어 공부해요."
     },
-    "duration": 3.38
+    "duration": 4.338
   },
   {
     "id": "sejong1-l2-043",
@@ -911,18 +890,17 @@
     "point": "마시다 → 마셔요",
     "explanation": "마시＋어요→마셔요。最后元音看词干 시，不看整个单词前面的 마。",
     "source": "教材语法 p.44",
-    "audio": "sejong-audio/lesson2/sejong1-l2-043-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-043-gemini.mp3",
+    "audio_status": "Gemini 合成 · 男女对话",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
-      "text": "유진 씨, 뭐 해요?\n지금 커피 마셔요.",
-      "emotion_control": false
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Charon / Sulafat",
+      "text": "유진 씨, 뭐 해요?\n지금 커피 마셔요."
     },
-    "duration": 3.23
+    "duration": 4.272
   },
   {
     "id": "sejong1-l2-044",
@@ -933,18 +911,17 @@
     "point": "자다 → 자요",
     "explanation": "자＋아요 合并成 자요。-아요/-어요 是日常敬语，可按语境表达现在的动作。",
     "source": "教材语法 p.44",
-    "audio": "sejong-audio/lesson2/sejong1-l2-044-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-044-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
-      "text": "메이 씨는 지금 자요.",
-      "emotion_control": false
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
+      "text": "메이 씨는 지금 자요."
     },
-    "duration": 1.52
+    "duration": 2.367
   },
   {
     "id": "sejong1-l2-045",
@@ -955,18 +932,17 @@
     "point": "전화하다 → 전화해요",
     "explanation": "하다 类动词集中记 하다→해요，可迁移到 운동하다、일하다、공부하다。",
     "source": "教材语法 p.44",
-    "audio": "sejong-audio/lesson2/sejong1-l2-045-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-045-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
-      "text": "오한 씨는 전화해요.",
-      "emotion_control": false
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
+      "text": "오한 씨는 전화해요."
     },
-    "duration": 1.47
+    "duration": 2.356
   },
   {
     "id": "sejong1-l2-046",
@@ -1019,18 +995,18 @@
     "point": "오늘 · 에 가요",
     "explanation": "오늘 是今天；백화점 是百货商店。用“去某地”回答今天的安排。",
     "source": "教材语法 p.45",
-    "audio": "sejong-audio/lesson2/sejong1-l2-048-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-048-gemini.mp3",
+    "audio_status": "Gemini 合成 · 男女对话",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat / Charon",
       "text": "오늘 뭐 해요?\n백화점에 가요.",
-      "emotion_control": false
+      "answer_input": "백화점에 가요. 오늘 가요.（仅保留第一句）"
     },
-    "duration": 2.35
+    "duration": 3.4
   },
   {
     "id": "sejong1-l2-049",
@@ -1041,18 +1017,17 @@
     "point": "어디 가요?",
     "explanation": "어디에 가요? 的口语表达，可省略疑问词 어디 后面的 에；回答仍用 식당에 가요。",
     "source": "教材语法 p.45",
-    "audio": "sejong-audio/lesson2/sejong1-l2-049-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-049-gemini.mp3",
+    "audio_status": "Gemini 合成 · 男女对话",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
-      "text": "어디 가요?\n지금 식당에 가요.",
-      "emotion_control": false
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat / Charon",
+      "text": "어디 가요?\n지금 식당에 가요."
     },
-    "duration": 2.47
+    "duration": 3.734
   },
   {
     "id": "sejong1-l2-050",
@@ -1063,18 +1038,17 @@
     "point": "가다→가요；오다→와요",
     "explanation": "가＋아요→가요；오＋아요→와요。先去 다，再看词干最后元音，接词尾后可能合并。",
     "source": "自编对比整理；依据教材本课语法，含扩展",
-    "audio": "sejong-audio/lesson2/sejong1-l2-050-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-050-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
-      "text": "가요.\n와요.",
-      "emotion_control": false
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
+      "text": "가요.\n와요."
     },
-    "duration": 1.14
+    "duration": 2.156
   },
   {
     "id": "sejong1-l2-051",
@@ -1085,18 +1059,17 @@
     "point": "宾语＋을/를",
     "explanation": "有收音＋을，无收音＋를。例如 밥을、물을、커피를。宾语在动词前，语境清楚时助词可省略。",
     "source": "自编对比整理；依据教材本课语法，含扩展",
-    "audio": "sejong-audio/lesson2/sejong1-l2-051-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-051-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
-      "text": "밥을 먹어요.\n물을 마셔요.",
-      "emotion_control": false
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
+      "text": "밥을 먹어요.\n물을 마셔요."
     },
-    "duration": 2.2
+    "duration": 3.092
   },
   {
     "id": "sejong1-l2-052",
@@ -1107,18 +1080,17 @@
     "point": "这次去 · 经常往返",
     "explanation": "가요 着重去的动作或安排；다녀요 常表示经常往返某地，如上班、上学。",
     "source": "自编对比整理；依据教材本课语法，含扩展",
-    "audio": "sejong-audio/lesson2/sejong1-l2-052-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-052-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
-      "text": "회사에 가요.\n회사에 다녀요.",
-      "emotion_control": false
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
+      "text": "회사에 가요.\n회사에 다녀요."
     },
-    "duration": 2.26
+    "duration": 4.579
   },
   {
     "id": "sejong1-l2-053",
@@ -1129,17 +1101,16 @@
     "point": "해요体 · 합니다体",
     "explanation": "两个句子都有礼貌。공부하다→공부해요／공부합니다。格式体看词干末尾收音：无收音接 ㅂ니다，有收音接 습니다，ㄹ 收音脱落后接 ㅂ니다。此卡仅作扩展识别。",
     "source": "自编对比整理；依据教材本课语法，含扩展",
-    "audio": "sejong-audio/lesson2/sejong1-l2-053-yuna.mp3",
-    "audio_status": "Yuna 慢速合成 · 149 语速 · 真人录音未匹配",
-    "audio_verification": "synthesized_not_human_listened",
+    "audio": "sejong-audio/lesson2/sejong1-l2-053-gemini.mp3",
+    "audio_status": "Gemini 合成 · Sulafat 女声",
+    "audio_verification": "gemini_decode_checked",
     "audio_kind": "synth",
     "audio_source": {
-      "engine": "macOS say",
-      "voice": "Yuna",
-      "rate": 149,
-      "text": "한국어 공부해요.\n한국어를 공부합니다.",
-      "emotion_control": false
+      "engine": "Gemini",
+      "model": "gemini-2.5-flash-preview-tts",
+      "voice": "Sulafat",
+      "text": "한국어 공부해요.\n한국어를 공부합니다."
     },
-    "duration": 3.26
+    "duration": 5.146
   }
 ]

@@ -471,7 +471,7 @@
     "source": "教材词汇例句 p.8",
     "audio": "sejong-audio/lesson3/sejong1-l3-021-gemini.mp3",
     "audio_status": "Gemini 合成 · Sulafat 女声",
-    "audio_verification": "gemini_decode_checked",
+    "audio_verification": "ai_listened_not_human_verified",
     "audio_kind": "synth",
     "audio_source": {
       "engine": "Gemini",
@@ -493,7 +493,7 @@
     "source": "教材词汇例句 p.8",
     "audio": "sejong-audio/lesson3/sejong1-l3-022-gemini.mp3",
     "audio_status": "Gemini 合成 · Sulafat 女声",
-    "audio_verification": "gemini_decode_checked",
+    "audio_verification": "ai_listened_not_human_verified",
     "audio_kind": "synth",
     "audio_source": {
       "engine": "Gemini",
@@ -515,7 +515,7 @@
     "source": "教材词汇例句 p.8",
     "audio": "sejong-audio/lesson3/sejong1-l3-023-gemini.mp3",
     "audio_status": "Gemini 合成 · Sulafat 女声",
-    "audio_verification": "gemini_decode_checked",
+    "audio_verification": "ai_listened_not_human_verified",
     "audio_kind": "synth",
     "audio_source": {
       "engine": "Gemini",
@@ -537,7 +537,7 @@
     "source": "教材词汇例句 p.8",
     "audio": "sejong-audio/lesson3/sejong1-l3-024-gemini.mp3",
     "audio_status": "Gemini 合成 · Sulafat 女声",
-    "audio_verification": "gemini_decode_checked",
+    "audio_verification": "ai_listened_not_human_verified",
     "audio_kind": "synth",
     "audio_source": {
       "engine": "Gemini",
@@ -559,7 +559,7 @@
     "source": "教材词汇例句 p.8",
     "audio": "sejong-audio/lesson3/sejong1-l3-025-gemini.mp3",
     "audio_status": "Gemini 合成 · Sulafat 女声",
-    "audio_verification": "gemini_decode_checked",
+    "audio_verification": "ai_listened_not_human_verified",
     "audio_kind": "synth",
     "audio_source": {
       "engine": "Gemini",
@@ -581,7 +581,7 @@
     "source": "教材词汇例句 p.8",
     "audio": "sejong-audio/lesson3/sejong1-l3-026-gemini.mp3",
     "audio_status": "Gemini 合成 · Sulafat 女声",
-    "audio_verification": "gemini_decode_checked",
+    "audio_verification": "ai_listened_not_human_verified",
     "audio_kind": "synth",
     "audio_source": {
       "engine": "Gemini",
@@ -603,7 +603,7 @@
     "source": "教材词汇例句 p.8",
     "audio": "sejong-audio/lesson3/sejong1-l3-027-gemini.mp3",
     "audio_status": "Gemini 合成 · Sulafat 女声",
-    "audio_verification": "gemini_decode_checked",
+    "audio_verification": "ai_listened_not_human_verified",
     "audio_kind": "synth",
     "audio_source": {
       "engine": "Gemini",
@@ -625,7 +625,7 @@
     "source": "教材词汇例句 p.8",
     "audio": "sejong-audio/lesson3/sejong1-l3-028-gemini.mp3",
     "audio_status": "Gemini 合成 · Sulafat 女声",
-    "audio_verification": "gemini_decode_checked",
+    "audio_verification": "ai_listened_not_human_verified",
     "audio_kind": "synth",
     "audio_source": {
       "engine": "Gemini",
@@ -647,7 +647,7 @@
     "source": "教材词汇例句 p.8",
     "audio": "sejong-audio/lesson3/sejong1-l3-029-gemini.mp3",
     "audio_status": "Gemini 合成 · Sulafat 女声",
-    "audio_verification": "gemini_decode_checked",
+    "audio_verification": "ai_listened_not_human_verified",
     "audio_kind": "synth",
     "audio_source": {
       "engine": "Gemini",
@@ -669,7 +669,7 @@
     "source": "教材词汇例句 p.8",
     "audio": "sejong-audio/lesson3/sejong1-l3-030-gemini.mp3",
     "audio_status": "Gemini 合成 · Sulafat 女声",
-    "audio_verification": "gemini_decode_checked",
+    "audio_verification": "ai_listened_not_human_verified",
     "audio_kind": "synth",
     "audio_source": {
       "engine": "Gemini",
@@ -683,23 +683,23 @@
     "id": "sejong1-l3-031",
     "kind": "例句",
     "lesson": "3-2",
-    "front": "오늘은 십일이에요.",
+    "front": "오늘은 십일일이에요.",
     "meaning": "今天是十一号。",
     "point": "십일 · 数字的用法",
-    "explanation": "십＋일＝11；日期中的 일 同时可表示“日”。\n\n发音提醒｜오늘은 → [오느른]；십일이에요 → [시비리에요]，两处连读连起来。",
-    "pronunciation": "오늘은 → [오느른]；십일이에요 → [시비리에요]，两处连读连起来。",
+    "explanation": "십일（十一）＋ 일（日）＝十一号。两个 일 都要读出来。\n\n发音提醒｜오늘은 → [오느른]；십일일이에요 → [시비리리에요]。",
+    "pronunciation": "오늘은 → [오느른]；십일일이에요 → [시비리리에요]。",
     "source": "教材词汇例句 p.9",
-    "audio": "sejong-audio/lesson3/sejong1-l3-031-gemini.mp3",
+    "audio": "sejong-audio/lesson3/sejong1-l3-031-gemini-v2.mp3",
     "audio_status": "Gemini 合成 · Sulafat 女声",
-    "audio_verification": "gemini_decode_checked",
+    "audio_verification": "ai_listened_not_human_verified",
     "audio_kind": "synth",
     "audio_source": {
       "engine": "Gemini",
       "model": "gemini-2.5-flash-preview-tts",
       "voice": "Sulafat",
-      "text": "오늘은 십일이에요."
+      "text": "오늘은 십일 일이에요."
     },
-    "duration": 2.138
+    "duration": 2.939
   },
   {
     "id": "sejong1-l3-032",
@@ -708,20 +708,20 @@
     "front": "내일은 십이일이에요.",
     "meaning": "明天是十二号。",
     "point": "십이 · 数字的用法",
-    "explanation": "십이일＝12日；십이 是数字，末尾 일 是“日”。\n\n发音提醒｜내일은 → [내이른]；십이일 → [시비일]，数字 이 与日期 일 都保留。",
-    "pronunciation": "내일은 → [내이른]；십이일 → [시비일]，数字 이 与日期 일 都保留。",
+    "explanation": "십이（十二）＋ 일（日）＝十二号。\n\n发音提醒｜내일은 → [내이른]；십이일이에요 → [시비이리에요]。십이 连成 [시비]，再接 [이리에요]，中间不断开。",
+    "pronunciation": "내일은 → [내이른]；십이일이에요 → [시비이리에요]。십이 连成 [시비]，再接 [이리에요]，中间不断开。",
     "source": "教材词汇例句 p.9",
-    "audio": "sejong-audio/lesson3/sejong1-l3-032-gemini.mp3",
+    "audio": "sejong-audio/lesson3/sejong1-l3-032-gemini-v2.mp3",
     "audio_status": "Gemini 合成 · Sulafat 女声",
-    "audio_verification": "gemini_decode_checked",
+    "audio_verification": "ai_listened_not_human_verified",
     "audio_kind": "synth",
     "audio_source": {
       "engine": "Gemini",
       "model": "gemini-2.5-flash-preview-tts",
       "voice": "Sulafat",
-      "text": "내일은 십이일이에요."
+      "text": "내이른 시비이리에요."
     },
-    "duration": 3.148
+    "duration": 2.29
   },
   {
     "id": "sejong1-l3-033",
@@ -735,7 +735,7 @@
     "source": "教材词汇例句 p.9",
     "audio": "sejong-audio/lesson3/sejong1-l3-033-gemini.mp3",
     "audio_status": "Gemini 合成 · Sulafat 女声",
-    "audio_verification": "gemini_decode_checked",
+    "audio_verification": "ai_listened_not_human_verified",
     "audio_kind": "synth",
     "audio_source": {
       "engine": "Gemini",
@@ -757,7 +757,7 @@
     "source": "教材词汇例句 p.9",
     "audio": "sejong-audio/lesson3/sejong1-l3-034-gemini.mp3",
     "audio_status": "Gemini 合成 · Sulafat 女声",
-    "audio_verification": "gemini_decode_checked",
+    "audio_verification": "ai_listened_not_human_verified",
     "audio_kind": "synth",
     "audio_source": {
       "engine": "Gemini",
@@ -779,7 +779,7 @@
     "source": "教材词汇例句 p.9",
     "audio": "sejong-audio/lesson3/sejong1-l3-035-gemini.mp3",
     "audio_status": "Gemini 合成 · Sulafat 女声",
-    "audio_verification": "gemini_decode_checked",
+    "audio_verification": "ai_listened_not_human_verified",
     "audio_kind": "synth",
     "audio_source": {
       "engine": "Gemini",
@@ -801,7 +801,7 @@
     "source": "教材词汇例句 p.9",
     "audio": "sejong-audio/lesson3/sejong1-l3-036-gemini.mp3",
     "audio_status": "Gemini 合成 · Sulafat 女声",
-    "audio_verification": "gemini_decode_checked",
+    "audio_verification": "ai_listened_not_human_verified",
     "audio_kind": "synth",
     "audio_source": {
       "engine": "Gemini",
@@ -823,7 +823,7 @@
     "source": "教材词汇例句 p.9",
     "audio": "sejong-audio/lesson3/sejong1-l3-037-gemini.mp3",
     "audio_status": "Gemini 合成 · Sulafat 女声",
-    "audio_verification": "gemini_decode_checked",
+    "audio_verification": "ai_listened_not_human_verified",
     "audio_kind": "synth",
     "audio_source": {
       "engine": "Gemini",
@@ -845,7 +845,7 @@
     "source": "教材词汇例句 p.9",
     "audio": "sejong-audio/lesson3/sejong1-l3-038-gemini.mp3",
     "audio_status": "Gemini 合成 · Sulafat 女声",
-    "audio_verification": "gemini_decode_checked",
+    "audio_verification": "ai_listened_not_human_verified",
     "audio_kind": "synth",
     "audio_source": {
       "engine": "Gemini",
@@ -865,17 +865,17 @@
     "explanation": "日期＋에 表示“在某天”；만나다→만나요。\n\n发音提醒｜십구일 → [십꾸일]；일에 → [이레]，日期后接 에 时 ㄹ 连读。",
     "pronunciation": "십구일 → [십꾸일]；일에 → [이레]，日期后接 에 时 ㄹ 连读。",
     "source": "教材词汇例句 p.9",
-    "audio": "sejong-audio/lesson3/sejong1-l3-039-gemini.mp3",
+    "audio": "sejong-audio/lesson3/sejong1-l3-039-gemini-v2.mp3",
     "audio_status": "Gemini 合成 · Sulafat 女声",
-    "audio_verification": "gemini_decode_checked",
+    "audio_verification": "ai_listened_not_human_verified",
     "audio_kind": "synth",
     "audio_source": {
       "engine": "Gemini",
       "model": "gemini-2.5-flash-preview-tts",
       "voice": "Sulafat",
-      "text": "십구일에 만나요."
+      "text": "십꾸일에 만나요."
     },
-    "duration": 2.115
+    "duration": 2.189
   },
   {
     "id": "sejong1-l3-040",
@@ -889,7 +889,7 @@
     "source": "教材词汇例句 p.9",
     "audio": "sejong-audio/lesson3/sejong1-l3-040-gemini.mp3",
     "audio_status": "Gemini 合成 · Sulafat 女声",
-    "audio_verification": "gemini_decode_checked",
+    "audio_verification": "ai_listened_not_human_verified",
     "audio_kind": "synth",
     "audio_source": {
       "engine": "Gemini",
@@ -934,7 +934,7 @@
     "source": "教材语法 p.46；发音与号码读法为整理补充",
     "audio": "sejong-audio/lesson3/sejong1-l3-042-gemini.mp3",
     "audio_status": "Gemini 合成 · 男女对话",
-    "audio_verification": "gemini_decode_checked",
+    "audio_verification": "ai_listened_not_human_verified",
     "audio_kind": "synth",
     "audio_source": {
       "engine": "Gemini",
@@ -956,7 +956,7 @@
     "source": "教材语法 p.46；发音与号码读法为整理补充",
     "audio": "sejong-audio/lesson3/sejong1-l3-043-gemini.mp3",
     "audio_status": "Gemini 合成 · 男女对话",
-    "audio_verification": "gemini_decode_checked",
+    "audio_verification": "ai_listened_not_human_verified",
     "audio_kind": "synth",
     "audio_source": {
       "engine": "Gemini",
@@ -978,7 +978,7 @@
     "source": "教材语法 p.46；发音与号码读法为整理补充",
     "audio": "sejong-audio/lesson3/sejong1-l3-044-gemini.mp3",
     "audio_status": "Gemini 合成 · 男女对话",
-    "audio_verification": "gemini_decode_checked",
+    "audio_verification": "ai_listened_not_human_verified",
     "audio_kind": "synth",
     "audio_source": {
       "engine": "Gemini",
@@ -1069,7 +1069,7 @@
     "source": "教材语法 p.47；发音与号码读法为整理补充",
     "audio": "sejong-audio/lesson3/sejong1-l3-048-gemini.mp3",
     "audio_status": "Gemini 合成 · 男女对话",
-    "audio_verification": "gemini_decode_checked",
+    "audio_verification": "ai_listened_not_human_verified",
     "audio_kind": "synth",
     "audio_source": {
       "engine": "Gemini",
@@ -1091,7 +1091,7 @@
     "source": "教材语法 p.47；发音与号码读法为整理补充",
     "audio": "sejong-audio/lesson3/sejong1-l3-049-gemini.mp3",
     "audio_status": "Gemini 合成 · 男女对话",
-    "audio_verification": "gemini_decode_checked",
+    "audio_verification": "ai_listened_not_human_verified",
     "audio_kind": "synth",
     "audio_source": {
       "engine": "Gemini",
@@ -1113,7 +1113,7 @@
     "source": "教材语法 p.47；发音与号码读法为整理补充",
     "audio": "sejong-audio/lesson3/sejong1-l3-050-gemini.mp3",
     "audio_status": "Gemini 合成 · 男女对话",
-    "audio_verification": "gemini_decode_checked",
+    "audio_verification": "ai_listened_not_human_verified",
     "audio_kind": "synth",
     "audio_source": {
       "engine": "Gemini",
@@ -1179,24 +1179,71 @@
     "explanation": "先听再分组：普通连读、紧音化、添加音与鼻音化；不把所有数字套进同一条连读公式。\n\n发音提醒｜[시빌·시비·시보]／[십쌈·십싸·십꾸]／[심뉵]。",
     "pronunciation": "[시빌·시비·시보]／[십쌈·십싸·십꾸]／[심뉵]。",
     "source": "自编对比整理；依据教材第三课及国立国语院发音资料",
-    "audio": "sejong-audio/lesson3/sejong1-l3-053-gemini.mp3",
-    "audio_status": "Gemini 合成 · Sulafat 女声",
-    "audio_verification": "gemini_decode_checked",
-    "audio_kind": "synth",
+    "audio": "sejong-audio/lesson3/sejong1-l3-053-textbook.mp3",
+    "audio_status": "教材真人原声 · 七个数字原速组合",
+    "audio_verification": "ai_listened_not_human_verified",
+    "audio_kind": "human",
     "audio_source": {
-      "engine": "Gemini",
-      "model": "gemini-2.5-flash-preview-tts",
-      "voice": "Sulafat",
-      "text": "십일. 십이. 십오.\n십삼. 십사. 십구.\n십육.",
       "segments": [
-        "시빌",
-        "시비",
-        "십오 번 버스가 와요.（截取 십오）",
-        "13, 14, 19.",
-        "십육."
+        {
+          "id": "sejong1-l3-011",
+          "track": "1_Tr028-7022.mp3",
+          "start": 10.778,
+          "end": 11.876,
+          "asr_text": "11",
+          "match_method": "ASR numeric order + 10 isolated silence-bounded utterances; textbook order visually checked"
+        },
+        {
+          "id": "sejong1-l3-012",
+          "track": "1_Tr028-7022.mp3",
+          "start": 13.731,
+          "end": 14.85,
+          "asr_text": "12",
+          "match_method": "ASR numeric order + 10 isolated silence-bounded utterances; textbook order visually checked"
+        },
+        {
+          "id": "sejong1-l3-015",
+          "track": "1_Tr028-7022.mp3",
+          "start": 22.754,
+          "end": 23.857,
+          "asr_text": "15",
+          "match_method": "ASR numeric order + 10 isolated silence-bounded utterances; textbook order visually checked"
+        },
+        {
+          "id": "sejong1-l3-013",
+          "track": "1_Tr028-7022.mp3",
+          "start": 16.653,
+          "end": 17.855,
+          "asr_text": "13",
+          "match_method": "ASR numeric order + 10 isolated silence-bounded utterances; textbook order visually checked"
+        },
+        {
+          "id": "sejong1-l3-014",
+          "track": "1_Tr028-7022.mp3",
+          "start": 19.72,
+          "end": 20.996,
+          "asr_text": "14",
+          "match_method": "ASR numeric order + 10 isolated silence-bounded utterances; textbook order visually checked"
+        },
+        {
+          "id": "sejong1-l3-019",
+          "track": "1_Tr028-7022.mp3",
+          "start": 34.46,
+          "end": 35.689,
+          "asr_text": "19",
+          "match_method": "ASR numeric order + 10 isolated silence-bounded utterances; textbook order visually checked"
+        },
+        {
+          "id": "sejong1-l3-016",
+          "track": "1_Tr028-7022.mp3",
+          "start": 25.692,
+          "end": 26.755,
+          "asr_text": "16",
+          "match_method": "ASR numeric order + 10 isolated silence-bounded utterances; textbook order visually checked"
+        }
       ]
     },
-    "duration": 8.342
+    "duration": 9.391
   },
   {
     "id": "sejong1-l3-054",
@@ -1210,7 +1257,7 @@
     "source": "自编对比整理；依据教材第三课及国立国语院发音资料",
     "audio": "sejong-audio/lesson3/sejong1-l3-054-gemini.mp3",
     "audio_status": "Gemini 合成 · Sulafat 女声",
-    "audio_verification": "gemini_decode_checked",
+    "audio_verification": "ai_listened_not_human_verified",
     "audio_kind": "synth",
     "audio_source": {
       "engine": "Gemini",
@@ -1232,7 +1279,7 @@
     "source": "自编对比整理；依据教材第三课及国立国语院发音资料",
     "audio": "sejong-audio/lesson3/sejong1-l3-055-gemini.mp3",
     "audio_status": "Gemini 合成 · Sulafat 女声",
-    "audio_verification": "gemini_decode_checked",
+    "audio_verification": "ai_listened_not_human_verified",
     "audio_kind": "synth",
     "audio_source": {
       "engine": "Gemini",
@@ -1254,7 +1301,7 @@
     "source": "自编对比整理；依据教材第三课及国立国语院发音资料",
     "audio": "sejong-audio/lesson3/sejong1-l3-056-gemini.mp3",
     "audio_status": "Gemini 合成 · Sulafat 女声",
-    "audio_verification": "gemini_decode_checked",
+    "audio_verification": "ai_listened_not_human_verified",
     "audio_kind": "synth",
     "audio_source": {
       "engine": "Gemini",
